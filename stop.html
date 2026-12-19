@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="background">
+    <div class="stopContainer">
+<div class="stopSign"></div>
+<div class="question">Can you stop thinking?</div> 
+<div class="goSign"></div>
+<div class="go"><a href="exoskel.html">GO</a></div>
+    </div>
+
+
+<script src="jquery-4.1.0.min.js"></script>
+
+<script>
+$(document).ready(function questionChange(){
+ $( "div.question" )
+.delay(3000)
+ .queue(function(next){
+    $(this).text("Can you stop thinking?");
+    next();
+     })
+ .delay(3000)
+ .queue(function(next){
+    $(this).text("Can you stay?");
+    next();
+     })
+  .delay(3000)
+.queue(function(next){
+    $(this).text("Are you willing?");
+    next();
+     })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("Are you there?");
+    next();
+    })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("How big is a rock?");
+    next();
+     })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("How does it feel?");
+    next();
+})
+    .delay(3000)
+.queue(function(next){
+    $(this).text("Who is your escape?");
+    next();
+     })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("Who wins?");
+    next();
+    })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("What lengths would you go to?");
+    next();
+     })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("What gives?")
+    next();
+    })
+    questionChange();
+    next();
+})
+questionChange();
+</script>
+
+</body>
+</html>

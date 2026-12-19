@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="background">
+    <div class="voteOne">
+Take <span class="some">some</span> <span class="plates">plates</span>
+<p></p>
+Make sure they are all <span class="innocent">innocent</span>
+<p></p>
+<span class="stack">Stack</span> them up
+<p></p>
+Pick up a <span class="rock">rock</span>
+<p></p>
+Make sure <span class="itsClean">it is clean</span>
+<p></p>
+Drop the <span class="rock">rock</span> on the stack of <span class="plates">plates</span>
+<p></p>
+<marquee behavior="scroll" direction="left" scrollamount="2"><span class="waterRun">What colour does the water run?</span></marquee>
+    </div>
+
+<div class="voteFour">
+What can you change? 
+<p></p>
+Change it. 
+<p></p>
+Accept the consequences. 
+<p></p>
+<marquee behavior="scroll" direction="left" scrollamount="2"><span class="waterRun">What colour are your mother's tears?</span></marquee>
+</div>
+
+<div class="voteTwo"> 
+    Go to the polling station
+    <p></p>
+Cast your vote
+<p></p>
+Go to the sink and wash your hands
+
+<marquee behavior="scroll" direction="left" scrollamount="2"><span class="waterRun">What colour does the water run?</span></marquee>
+</div>
+
+
+
+<div class="voteThree">
+Have a conversation with <span class="yourself">yourself</span>
+<p></p>
+Have it <span class="loudly">loudly</span> in a <span class="public">a public space</span>
+<p></p>
+Wash out your <span class="mouth">mouth</span>
+<marquee behavior="scroll" direction="left" scrollamount="2"><span class="waterRun">What colour does the water run?</span></marquee>
+</div>
+
+<div class="next"><a href="stop.html">next</a></div>
+
+<div class="readThis"><marquee behavior="scroll" direction="right" scrollamount="6"> read this before you vote watch this before you vote know this before you vote red party exposed blue party exposed fish party exposed tooth party exposed predictions opinions facts facts facts vote for you vote for me vote for your neighbour vote for your mother lies lies lies </marquee></div>
+<div class="ourPolicy"><marquee behavior="scroll" direction="left" scrollamount="6"> our policy is love we love our country we want to be allowed to love our country we want other countries to be allowed to love our country our food our women we think God is love we love God God loves you God loves our country we want to be allowed to love God in our country</marquee></div>
+
+<script src="jquery-4.1.0.min.js"></script>
+
+<script>
+$(document).ready(function someChange() {
+$("div.next").delay(5000).show(5);
+});
+</script>
+
+<script>
+$(document).ready(function someChange(){
+ $( "span.some" )
+    .delay(500)
+    .queue(function(next){
+        $(this).text("some");
+        next();
+    })
+    .delay(1000)
+.queue(function(next){
+    $(this).text("a few");
+    next();
+     })
+    .delay(1000)
+.queue(function(next){
+    $(this).text("any amount of");
+    next();
+    })
+someChange();
+next();
+    });
+someChange();
+</script>
+
+<script>
+$(document).ready(function platesChange(){
+ $( "span.plates" )
+    .delay(1500)
+    .queue(function(next){
+        $(this).text("plates");
+        next();
+    })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("teeth");
+    next();
+    })
+platesChange();
+next();
+    }
+);
+platesChange();
+</script>
+
+<script>
+$(document).ready(function innocentChange(){
+ $( "span.innocent" )
+    .delay(2000)
+    .queue(function(next){
+        $(this).text("innocent");
+        next();
+    })
+    .delay(2000)
+.queue(function(next){
+    $(this).text("chipped");
+    next();
+    })
+    .delay(2000)
+.queue(function(next){
+    $(this).text("porcelain");
+    next();
+    })
+innocentChange();
+next();
+    }
+);
+innocentChange();
+</script>
+
+<script>
+$(document).ready(function stackChange(){
+ $( "span.stack" )
+    .delay(1250)
+    .queue(function(next){
+        $(this).text("Stack");
+        next();
+    })
+    .delay(2500)
+.queue(function(next){
+    $(this).text("Round");
+    next();
+    })
+stackChange();
+next();
+    }
+);
+stackChange();
+</script>
+
+<script>
+$(document).ready(function rockChange(){
+ $( "span.rock" )
+    .delay(500)
+    .queue(function(next){
+        $(this).text("rock");
+        next();
+    })
+    .delay(1000)
+.queue(function(next){
+    $(this).text("pebble");
+    next();
+    })
+    .delay(1000)
+.queue(function(next){
+    $(this).text("shoe");
+    next();
+    })
+rockChange();
+next();
+    }
+);
+rockChange();
+</script>
+
+<script>
+$(document).ready(function cleanChange(){
+ $( "span.itsClean" )
+    .delay(2500)
+    .queue(function(next){
+        $(this).text("it is clean");
+        next();
+    })
+    .delay(5000)
+.queue(function(next){
+    $(this).text("you clean it");
+    next();
+    })
+cleanChange();
+next();
+    }
+);
+cleanChange();
+</script>
+
+<script>
+$(document).ready(function yourselfChange(){
+ $( "span.yourself" )
+    .delay(2000)
+    .queue(function(next){
+        $(this).text("yourself");
+        next();
+    })
+    .delay(2000)
+.queue(function(next){
+    $(this).text("a friend");
+    next();
+    })
+    .delay(2000)
+.queue(function(next){
+    $(this).text("the wall");
+    next();
+    })
+yourselfChange();
+next();
+    }
+);
+yourselfChange();
+</script>
+
+<script>
+$(document).ready(function loudlyChange(){
+ $( "span.loudly" )
+    .delay(1500)
+    .queue(function(next){
+        $(this).text("loudly");
+        next();
+    })
+    .delay(3000)
+.queue(function(next){
+    $(this).text("quietly");
+    next();
+    })
+loudlyChange();
+next();
+    }
+);
+loudlyChange();
+</script>
+
+<script>
+$(document).ready(function publicChange(){
+ $( "span.public" )
+    .delay(6000)
+    .queue(function(next){
+        $(this).text("a public space");
+        next();
+    })
+    .delay(6000)
+.queue(function(next){
+    $(this).text("the belly of a bottle of red");
+    next();
+    })
+publicChange();
+next();
+    }
+);
+publicChange();
+</script>
+
+<script>
+$(document).ready(function mouthChange(){
+ $( "span.mouth" )
+    .delay(1000)
+    .queue(function(next){
+        $(this).text("mouth");
+        next();
+    })
+    .delay(1000)
+.queue(function(next){
+    $(this).text("words");
+    next();
+    })
+    .delay(1000)
+.queue(function(next){
+    $(this).text("evening");
+    next();
+    })
+mouthChange();
+next();
+    }
+);
+mouthChange();
+</script>
+
+</body>
+</html>
